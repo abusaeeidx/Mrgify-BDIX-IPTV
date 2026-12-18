@@ -12,7 +12,7 @@
     "auto_update": true,
     "update_interval": "1 hours",
     "total_channels": 23,
-    "last_update": "2026-12-18 08:42 AM (BD Time)"
+    "last_update": "2026-12-18 02:52 PM (BD Time)"
   },
   "channels": [
     {
@@ -44,20 +44,20 @@
       "url": "https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8"
     },
     {
-      "name": "MTRSPT",
-      "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
-    },
-    {
       "name": "Pardesi TV",
       "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8"
     },
     {
-      "name": "Sony TV HD",
-      "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts"
-    },
-    {
       "name": "Horse & Country",
       "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "MTRSPT",
+      "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
+    },
+    {
+      "name": "Sony TV HD",
+      "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts"
     },
     {
       "name": "Hindi Hits HD",
@@ -84,16 +84,16 @@
       "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_vlow_sbr_v1/cfs/bbc_world_service_news_internet.m3u8"
     },
     {
+      "name": "Bhojpuri Cinema",
+      "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8"
+    },
+    {
       "name": "30A Music",
       "url": "https://30a-tv.com/music.m3u8"
     },
     {
       "name": "Cricket Gold",
       "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8"
-    },
-    {
-      "name": "Bhojpuri Cinema",
-      "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8"
     },
     {
       "name": "Animal Planet HD",
