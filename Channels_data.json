@@ -12,7 +12,7 @@
     "auto_update": true,
     "update_interval": "1 hours",
     "total_channels": 21,
-    "last_update": "2026-12-26 06:11 AM (BD Time)"
+    "last_update": "2026-12-26 12:03 PM (BD Time)"
   },
   "channels": [
     {
@@ -25,11 +25,11 @@
     },
     {
       "name": "Rajdhani TV (1080p)",
-      "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
+      "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8"
     },
     {
       "name": "Rajdhani TV (1080p)",
-      "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8"
+      "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
     },
     {
       "name": "Ekushey TV (480p)",
@@ -40,28 +40,24 @@
       "url": "https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8"
     },
     {
-      "name": "MTRSPT",
-      "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
-    },
-    {
       "name": "Pardesi TV",
       "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8"
-    },
-    {
-      "name": "Horse & Country",
-      "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8"
     },
     {
       "name": "Sony TV HD",
       "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts"
     },
     {
-      "name": "Hindi Hits HD",
-      "url": "http://146.59.253.52:8080/hindihitshd/index.m3u8"
+      "name": "MTRSPT",
+      "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
     },
     {
-      "name": "DW",
-      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
+      "name": "Horse & Country",
+      "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "Hindi Hits HD",
+      "url": "http://146.59.253.52:8080/hindihitshd/index.m3u8"
     },
     {
       "name": "Music TV",
@@ -70,6 +66,10 @@
     {
       "name": "Bhojpuri Cinema",
       "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8"
+    },
+    {
+      "name": "DW",
+      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
     },
     {
       "name": "Trace Sport",
