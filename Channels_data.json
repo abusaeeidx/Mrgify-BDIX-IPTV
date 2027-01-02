@@ -11,8 +11,8 @@
     "disclaimer": "Use at your own risk. Developer is not responsible for any misuse.",
     "auto_update": true,
     "update_interval": "1 hours",
-    "total_channels": 21,
-    "last_update": "2027-01-02 01:00 AM (BD Time)"
+    "total_channels": 19,
+    "last_update": "2027-01-02 06:36 AM (BD Time)"
   },
   "channels": [
     {
@@ -22,14 +22,6 @@
     {
       "name": "Boishakhi TV",
       "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8"
-    },
-    {
-      "name": "Rajdhani TV (1080p)",
-      "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8"
-    },
-    {
-      "name": "Rajdhani TV (1080p)",
-      "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
     },
     {
       "name": "Ekushey TV (480p)",
@@ -56,20 +48,20 @@
       "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts"
     },
     {
-      "name": "Hindi Hits HD",
-      "url": "http://146.59.253.52:8080/hindihitshd/index.m3u8"
+      "name": "DW",
+      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
     },
     {
-      "name": "Trace Sport",
-      "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
+      "name": "Hindi Hits HD",
+      "url": "http://146.59.253.52:8080/hindihitshd/index.m3u8"
     },
     {
       "name": "Music TV",
       "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8"
     },
     {
-      "name": "Bhojpuri Cinema",
-      "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8"
+      "name": "Trace Sport",
+      "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
     },
     {
       "name": "Radio BBC",
@@ -80,16 +72,16 @@
       "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8"
     },
     {
-      "name": "30A Music",
-      "url": "https://30a-tv.com/music.m3u8"
-    },
-    {
-      "name": "DW",
-      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
+      "name": "Bhojpuri Cinema",
+      "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8"
     },
     {
       "name": "Rongeen TV",
       "url": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8"
+    },
+    {
+      "name": "30A Music",
+      "url": "https://30a-tv.com/music.m3u8"
     },
     {
       "name": "Animal Planet HD",
